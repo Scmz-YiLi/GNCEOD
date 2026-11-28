@@ -1,1 +1,1 @@
-# GNCEOD
+Granular-ball neighborhood combination entropy-based outlier detection
